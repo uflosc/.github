@@ -5,12 +5,19 @@
   </picture>
 </p>
 
-<p align="center"><b>One cloud on any hardware, from a single machine to a provider.</b><br>
+<p align="center"><b>One way to run every machine and every cloud.</b><br>
 <sub>a <a href="https://falkoss.org">falkOSS</a> project</sub></p>
 
-uflosc is planned as cloud software for everyone: it turns your own machines and rented servers into one cloud with
-virtual machines, networks and DNS. The same software is meant to run at home and at a provider, so that moving
-between clouds stays easy.
+uflosc is planned to bring your own computers, rented servers and accounts at cloud providers under one interface, with
+one description of what should run. A machine or a cloud connects in one of three ways:
+
+- **Hypervisor** – uflosc on the bare machine, running virtual machines: first x86-64, then arm64, later RISC-V.
+- **Agent** – a small program on a system you already have, such as a Mac mini or a Linux server.
+- **Adapter** – a translator to another cloud: first IONOS, later others such as AWS, Google Cloud or Azure. Anyone can
+  write one.
+
+The goal is an open protocol that providers can support themselves, and moving from one cloud to another with a plan you
+can read first. uflosc begins in Europe, where the law gives customers the right to switch providers.
 
 **uflosc** is free software – everything included, no telemetry.
 
