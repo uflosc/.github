@@ -11,7 +11,7 @@
 uflosc is meant to bring your own computers, rented servers and accounts at cloud providers under one interface, with
 one description of what should run. A machine or a cloud connects in one of three ways:
 
-- **Hypervisor** – uflosc on the bare machine, running virtual machines: first x86-64, then arm64, later RISC-V.
+- **Hypervisor** – uflosc on the bare machine, running virtual machines: x86-64, arm64 and RISC-V.
 - **Agent** – a small program on a system you already have, such as a Mac mini or a Linux server.
 - **Adapter** (planned) – a translator to another cloud: first IONOS, later others such as AWS, Google Cloud or Azure. Anyone can
   write one.
@@ -50,7 +50,7 @@ the same cloud on any hardware, so that moving from one provider to another stay
 | Repository | What |
 |---|---|
 | [uflosc](https://github.com/uflosc/uflosc) | the software and its documentation ([uflosc.dev](https://uflosc.dev)) |
-| [whitepaper](https://github.com/uflosc/whitepaper) | the whitepaper – Markdown, set to PDF with Typst |
+| [whitepaper](https://github.com/uflosc/whitepaper) | why uflosc exists and what it wants to become |
 | [brand](https://github.com/uflosc/brand) | the brand kit – logo, colours, icons |
 | [website](https://github.com/uflosc/website) | the landing page |
 
